@@ -107,15 +107,6 @@ Young: 3
 Adult: 4
 Senior: 3
 
-# Create a list to store counts of visitors in each age group
-visitor_counts = []
-
-# Count visitors in each age group
-for group in age_groups:
-    visitor_counts.append(len(age_groups[group]))
-
-# Define age group labels and plot a bar chart
-age_group_labels = list(age_groups.keys())
 
 plt.figure(figsize=(8, 6))
 plt.bar(age_group_labels, visitor_counts, color='skyblue')
